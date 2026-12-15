@@ -1,0 +1,29 @@
+{"ts": "2026-12-15T00:53:20+00:00", "level": "ERROR", "event": "error", "command": "key", "file": null, "reason": "Пароль має містити щонайменше 12 символів"}
+{"ts": "2026-12-15T00:53:42+00:00", "level": "INFO", "event": "key_created", "key_id": "c60aef143d6d8512", "label": "default"}
+{"ts": "2026-12-15T00:54:51+00:00", "level": "ERROR", "event": "error", "command": "enc", "file": "data/sample.txt", "reason": "Неправильний пароль"}
+{"ts": "2026-12-15T00:54:51+00:00", "level": "ERROR", "event": "error", "command": "dec", "file": "outputs/sample.enc", "reason": "[Errno 2] No such file or directory: 'outputs/sample.enc'"}
+{"ts": "2026-12-15T00:55:04+00:00", "level": "INFO", "event": "enc_start", "file": "data/sample.txt", "mode": "gcm", "bits": 256, "size": 116, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:55:04+00:00", "level": "INFO", "event": "enc_ok", "file": "outputs/sample.enc", "mode": "gcm", "size": 116, "sec": 0.0321, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:55:14+00:00", "level": "INFO", "event": "dec_start", "file": "outputs/sample.enc", "mode": "gcm", "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:55:14+00:00", "level": "INFO", "event": "dec_ok", "file": "outputs/sample.enc", "mode": "gcm", "sec": 0.0032, "tag_valid": true}
+{"ts": "2026-12-15T00:58:29+00:00", "level": "INFO", "event": "enc_start", "file": "data/sample.txt", "mode": "gcm", "bits": 256, "size": 116, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:58:29+00:00", "level": "INFO", "event": "enc_ok", "file": "outputs/g.enc", "mode": "gcm", "size": 116, "sec": 0.0717, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:59:03+00:00", "level": "INFO", "event": "enc_start", "file": "data/sample.txt", "mode": "cbc", "bits": 256, "size": 116, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:59:03+00:00", "level": "INFO", "event": "enc_ok", "file": "outputs/c.enc", "mode": "cbc", "size": 116, "sec": 0.0153, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:59:12+00:00", "level": "INFO", "event": "dec_start", "file": "outputs/c.enc", "mode": "cbc", "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:59:12+00:00", "level": "INFO", "event": "dec_ok", "file": "outputs/c.enc", "mode": "cbc", "sec": 0.0175, "tag_valid": true}
+{"ts": "2026-12-15T00:59:35+00:00", "level": "INFO", "event": "enc_start", "file": "data/sample.txt", "mode": "ctr", "bits": 128, "size": 116, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T00:59:35+00:00", "level": "INFO", "event": "enc_ok", "file": "outputs/t.enc", "mode": "ctr", "size": 116, "sec": 0.0076, "key_id": "c60aef143d6d8512"}
+{"ts": "2026-12-15T01:03:47+00:00", "level": "ERROR", "event": "error", "command": "dec", "file": "outputs/sample.enc", "reason": "Неправильний пароль"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_gcm.enc.tampered", "mode": "gcm", "attack": "змінено IV у заголовку", "reason": "InvalidTag: дані або тег змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_gcm.enc.tampered", "mode": "gcm", "attack": "змінено байт шифртексту", "reason": "InvalidTag: дані або тег змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_gcm.enc.tampered", "mode": "gcm", "attack": "змінено байт тегу", "reason": "InvalidTag: дані або тег змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_gcm.enc.tampered", "mode": "gcm", "attack": "обрізано кінець файлу", "reason": "InvalidTag: дані або тег змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_cbc.enc.tampered", "mode": "cbc", "attack": "змінено IV у заголовку", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_cbc.enc.tampered", "mode": "cbc", "attack": "змінено байт шифртексту", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_cbc.enc.tampered", "mode": "cbc", "attack": "змінено байт тегу", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_cbc.enc.tampered", "mode": "cbc", "attack": "обрізано кінець файлу", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_ctr.enc.tampered", "mode": "ctr", "attack": "змінено IV у заголовку", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_ctr.enc.tampered", "mode": "ctr", "attack": "змінено байт шифртексту", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_ctr.enc.tampered", "mode": "ctr", "attack": "змінено байт тегу", "reason": "HMAC не збігається: дані змінено"}
+{"ts": "2026-12-15T01:04:20+00:00", "level": "ERROR", "event": "tamper_detected", "file": "outputs/tamper_ctr.enc.tampered", "mode": "ctr", "attack": "обрізано кінець файлу", "reason": "HMAC не збігається: дані змінено"}

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+keystore.json
+data/*.bin
+*.dec
+*.enc
+*.tampered
